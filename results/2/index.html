@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>霍夫变换车道线检测</title>
+<style>*{box-sizing:border-box}body{margin:2rem auto;padding:0 1rem;max-width:1200px;font:16px/1.55 system-ui;color:#172a38;background:#f6f8fa}h1{margin:0}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px}figure,pre{margin:0;background:white;border:1px solid #c9d4d9;border-radius:8px;padding:12px}figcaption{font-weight:600;margin-bottom:8px}img{width:100%;height:clamp(160px,43vh,430px);object-fit:contain}pre{overflow:auto}</style>
+<main><small>机器视觉课程 · 实验 2</small><h1>霍夫变换车道线检测</h1><p>检测到 2 条边界</p><section class="gallery"><figure><figcaption>输入图像</figcaption><a href="input.jpg"><img src="input.jpg" alt="输入图像"></a></figure><figure><figcaption>道路区域内的标线候选边缘</figcaption><a href="edges.png"><img src="edges.png" alt="道路区域内的标线候选边缘"></a></figure><figure><figcaption>检测到的车道边界</figcaption><a href="lanes.jpg"><img src="lanes.jpg" alt="检测到的车道边界"></a></figure></section><h2>运行数据</h2><pre>{
+  &quot;输入&quot;: &quot;车道线检测用图.jpg&quot;,
+  &quot;原图宽高&quot;: [
+    3000,
+    4000
+  ],
+  &quot;车道边界&quot;: [
+    {
+      &quot;侧&quot;: &quot;左&quot;,
+      &quot;端点&quot;: [
+        [
+          1193,
+          1120
+        ],
+        [
+          0,
+          2300
+        ]
+      ],
+      &quot;支持线段&quot;: 10
+    },
+    {
+      &quot;侧&quot;: &quot;右&quot;,
+      &quot;端点&quot;: [
+        [
+          1557,
+          1120
+        ],
+        [
+          2997,
+          2610
+        ]
+      ],
+      &quot;支持线段&quot;: 59
+    }
+  ]
+}</pre></main></html>
